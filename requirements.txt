@@ -1,0 +1,8 @@
+decord==0.6.0
+einops==0.8.2
+numpy==2.4.3
+pandas==3.0.2
+scikit-learn==1.8.0
+tqdm==4.67.3
+transformers==5.5.0
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6
